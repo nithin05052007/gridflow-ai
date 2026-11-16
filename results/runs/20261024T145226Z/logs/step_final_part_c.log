@@ -1,0 +1,23 @@
+================================================================================
+PART C: STATE ESTIMATION & N-1 CONTINGENCY EXPERIMENTS
+================================================================================
+Constructing training features...
+Training Baselines (Ridge Intact, Ridge+Ind, Ridge Oracle, XGBoost, MLP)...
+
+[1/4] Running Full Outage Benchmark (All Branches + Intact, Bootstrap N=1000)...
+Saved complete outage models table to: D:\gridflow ai\results\runs\20261024T145226Z\evidence\outage_models.csv
+
+[2/4] Running 5-Fold Leave-Branches-Out Cross Validation...
+Saved Leave-Branches-Out CV table to: D:\gridflow ai\results\runs\20261024T145226Z\evidence\leave_branches_out.csv
+
+[3/4] Running Partial Observability & Noise Robustness Tests...
+Saved Partial Observability table to: D:\gridflow ai\results\runs\20261024T145226Z\evidence\partial_obs_noise.csv
+
+[4/4] Executing Single-Pipeline Uniform Latency Benchmark (1,000 Reps)...
+Saved Latency Benchmark table to: D:\gridflow ai\results\runs\20261024T145226Z\evidence\latency.csv
+
+================================================================================
+PART C COMPLETED SUCCESSFULLY! All 4 Evidence Files Generated in results/final/
+================================================================================
+
+--- STDERR ---

@@ -1,0 +1,21 @@
+Full intact holdout             model    n       R2  temporal_R2     RMSE
+            Ridge 1164 0.997616     0.988861 0.000622
+    Corrected MLP 1164 0.997719     0.990691 0.000608
+  Previous hybrid 1164 0.997616     0.988861 0.000622
+        Linear AC 1164 0.997209     0.981645 0.000673
+      Physics GNN 1164 0.999508     0.996269 0.000283
+Training bus mean 1164 0.769743    -0.057007 0.006112
+Controller replay 50 /200
+Controller replay 100 /200
+Controller replay 150 /200
+Controller replay 200 /200
+Controller replay:                      violation_cases  bus_violations  min_voltage  curtail_sum_MW
+model                                                                            
+API default PPO                    2               3     0.946975             0.0
+Audited PPO                        2               3     0.946189             0.0
+Fixed +0.01 pu rule                0               0     0.955374             0.0
+No control                         5               7     0.944530             0.0
+33-bus                     model  test_samples       R2  temporal_R2     RMSE
+original_full_data_scaler            75 0.999997     0.999693 0.000059
+        train_only_scaler            75 0.999998     0.999779 0.000050
+        training_bus_mean            75 0.988790    -0.030397 0.003413

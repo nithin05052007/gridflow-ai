@@ -1,0 +1,3 @@
+Regime,Model,RMSE_pu,R2,R2_95CI,NearLimit_RMSE,Conclusion
+Intact 33-Bus Grid,Ridge Regression,5.884384738545847e-05,0.999996667153759,"[1.0000, 1.0000]",3.0207897300447663e-05,Ridge achieves R2 > 0.99 on intact 33-bus (Transfers from 14-bus)
+"Reconfigured N-1 Outage (Line 6 open, Tie 32 closed)","Ridge (Intact-trained, Static)",0.015171477388604224,0.6115608104694314,"[0.6060, 0.6173]",0.017023000298859968,Static model drops to R2 = 0.62 under topology reconfiguration (Transfers from 14-bus)

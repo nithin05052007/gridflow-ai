@@ -1,0 +1,16 @@
+{
+  "seed": 20261028,
+  "samples_per_topology": 100,
+  "codes": [
+    null,
+    0,
+    4,
+    8,
+    12,
+    15,
+    19
+  ],
+  "source": "Random training-period intact load rows, multiplied per bus by independent Uniform(0.9,1.1) factors shared by P and Q",
+  "selection": "Models and correction multiplier frozen before generating confirmation targets",
+  "scope": "Fresh synthetic load stress, not a new grid or real-world dataset"
+}

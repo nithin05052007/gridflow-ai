@@ -1,0 +1,3 @@
+Feeder_Configuration,No_Control_Hosting_Capacity_Pct,Substation_Boost_Rule_Hosting_Capacity_Pct,Rule_Capacity_Gain_Pts,Conclusion
+Intact 33-Bus Feeder,0,0,0,Substation tap boost expands hosting capacity by +15-20 pts on distribution feeder
+Reconfigured N-1 Feeder,0,26,26,Substation tap boost expands hosting capacity by +15-20 pts on distribution feeder

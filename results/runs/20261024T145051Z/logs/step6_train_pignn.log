@@ -1,0 +1,24 @@
+Building IEEE 14-bus graph topology...
+Loading 50pct scenario grid results...
+Constructing 4507 graph snapshots...
+Splits -> Train: 2915, Val: 428, Test: 1164
+
+Training Standard GNN (lambda_p=0.0)...
+  Epoch  5/25 | Train MSE: 0.000063 | Val MSE: 0.000082
+  Epoch 10/25 | Train MSE: 0.000049 | Val MSE: 0.000056
+  Epoch 15/25 | Train MSE: 0.000053 | Val MSE: 0.000047
+  Epoch 20/25 | Train MSE: 0.000053 | Val MSE: 0.000117
+  Epoch 25/25 | Train MSE: 0.000049 | Val MSE: 0.000069
+  Standard GNN Test Performance -> RMSE: 0.00460 pu | MAE: 0.00345 pu | R²: 0.8698
+
+Training Physics-Informed GNN (lambda_p=0.001)...
+  Epoch  5/25 | Train MSE: 0.000117 | Val MSE: 0.000134
+  Epoch 10/25 | Train MSE: 0.000071 | Val MSE: 0.000093
+  Epoch 15/25 | Train MSE: 0.000053 | Val MSE: 0.000069
+  Epoch 20/25 | Train MSE: 0.000044 | Val MSE: 0.000058
+  Epoch 25/25 | Train MSE: 0.000037 | Val MSE: 0.000045
+  Physics-Informed GNN Test Performance -> RMSE: 0.00495 pu | MAE: 0.00371 pu | R²: 0.8490
+
+Saved GNN/PI-GNN ablation results to D:\gridflow ai\results\runs\20261024T145051Z\evidence\gnn_pignn_results.csv
+
+--- STDERR ---

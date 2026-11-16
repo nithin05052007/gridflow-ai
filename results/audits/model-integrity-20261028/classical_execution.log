@@ -1,0 +1,55 @@
+Classical reconstruction topology None valid 2915
+Classical reconstruction topology 1 valid 50
+Classical reconstruction topology 2 valid 50
+Classical reconstruction topology 3 valid 50
+Classical reconstruction topology 5 valid 50
+Classical reconstruction topology 6 valid 50
+Classical reconstruction topology 7 valid 50
+Classical reconstruction topology 9 valid 50
+Classical reconstruction topology 10 valid 48
+Classical reconstruction topology 11 valid 50
+Classical reconstruction topology 13 valid 50
+Classical reconstruction topology 14 valid 50
+Classical reconstruction topology 16 valid 50
+Classical reconstruction topology 17 valid 50
+Evaluated classical baseline None
+Classical reconstruction topology 0 valid 82
+Evaluated classical baseline 0
+Classical reconstruction topology 4 valid 100
+Evaluated classical baseline 4
+Classical reconstruction topology 8 valid 100
+Evaluated classical baseline 8
+Classical reconstruction topology 12 valid 100
+Evaluated classical baseline 12
+Classical reconstruction topology 15 valid 100
+Evaluated classical baseline 15
+Classical reconstruction topology 19 valid 100
+Evaluated classical baseline 19
+                         model  code   n       R2  temporal_R2     RMSE
+       Historical Ridge intact    -1 200 0.997618     0.989646 0.000614
+  Historical Ridge + indicator    -1 200 0.997778     0.990381 0.000593
+            Historical XGBoost    -1 200 0.985378     0.939576 0.001520
+       Historical Ridge intact     0 198 0.684258     0.018512 0.011637
+  Historical Ridge + indicator     0 198 0.681379     0.004833 0.011690
+            Historical XGBoost     0 198 0.628063    -0.221988 0.012631
+Ridge topology-specific oracle     0 198 0.994400     0.978662 0.001550
+       Historical Ridge intact     4 200 0.942533     0.570532 0.003573
+  Historical Ridge + indicator     4 200 0.940736     0.559929 0.003629
+            Historical XGBoost     4 200 0.905524     0.357005 0.004581
+Ridge topology-specific oracle     4 200 0.997131     0.986162 0.000798
+       Historical Ridge intact     8 200 0.766007     0.268502 0.007390
+  Historical Ridge + indicator     8 200 0.765483     0.266202 0.007399
+            Historical XGBoost     8 200 0.743328     0.157436 0.007740
+Ridge topology-specific oracle     8 200 0.997538     0.987473 0.000758
+       Historical Ridge intact    12 200 0.941706     0.947068 0.003384
+  Historical Ridge + indicator    12 200 0.942427     0.949572 0.003363
+            Historical XGBoost    12 200 0.906645     0.837617 0.004283
+Ridge topology-specific oracle    12 200 0.995509     0.988043 0.000939
+       Historical Ridge intact    15 200 0.927757     0.795607 0.003888
+  Historical Ridge + indicator    15 200 0.924422     0.785917 0.003977
+            Historical XGBoost    15 200 0.862927     0.586416 0.005356
+Ridge topology-specific oracle    15 200 0.993651     0.980710 0.001153
+       Historical Ridge intact    19 200 0.681967     0.003493 0.010892
+  Historical Ridge + indicator    19 200 0.678614    -0.004654 0.010949
+            Historical XGBoost    19 200 0.603420     0.082799 0.012163
+Ridge topology-specific oracle    19 200 0.990109     0.980468 0.001921

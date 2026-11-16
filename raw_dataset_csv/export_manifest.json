@@ -1,0 +1,36 @@
+{
+  "source_root": "D:\\yourfile\\ACN-Data-Static-main\\time series data",
+  "source_files": 85877,
+  "total_data_rows": 448817084,
+  "original_columns": [
+    "",
+    "Charging Current (A)",
+    "Actual Pilot (A)",
+    "Voltage (V)",
+    "Charging State",
+    "Energy Delivered (kWh)",
+    "Power (kW)"
+  ],
+  "added_provenance_column": "source_file",
+  "output": "D:\\gridflow ai\\raw_dataset_csv\\ACN_original_all_readings.csv",
+  "output_bytes": 58717946521,
+  "cleaning": false,
+  "filtering": false,
+  "resampling": false,
+  "numeric_conversion": false,
+  "missing_fields": "Empty cells only for columns absent in a source schema",
+  "schemas": [
+    {
+      "columns": [
+        "",
+        "Charging Current (A)",
+        "Actual Pilot (A)",
+        "Voltage (V)",
+        "Charging State",
+        "Energy Delivered (kWh)",
+        "Power (kW)"
+      ],
+      "files": 85877
+    }
+  ]
+}

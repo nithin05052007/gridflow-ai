@@ -1,0 +1,3 @@
+model,mean_outage_R2,median_outage_R2,positive_R2_outages,outage_count,mean_outage_RMSE_pu
+Gated hybrid (GNN correction on outages),0.87660151720047,0.946291983127594,6,6,0.005644057289123519
+Ridge baseline,0.8334049880504608,0.8517926037311554,6,6,0.006576424196077115

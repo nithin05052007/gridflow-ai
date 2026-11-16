@@ -1,0 +1,164 @@
+{
+  "run_id": "20261027T174336Z",
+  "started_at_utc": "2026-10-27T23:13:36.777361+05:30",
+  "status": "incomplete",
+  "python_executable": "D:\\gridflow ai\\venv\\Scripts\\python.exe",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "random_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "ppo_training_seeds": [
+    42,
+    123,
+    456
+  ],
+  "heldout_outage_code_indices": [
+    0,
+    4,
+    8,
+    12,
+    15,
+    19
+  ],
+  "package_versions": {
+    "pandapower": "3.5.4",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "torch": "2.13.0",
+    "torch-geometric": "2.8.0.post1",
+    "stable-baselines3": "2.9.0",
+    "xgboost": "3.2.0"
+  },
+  "inputs": {
+    "output_final/site_load_15min_clean.csv": {
+      "sha256": "ff32cab7128cab95e4f1db94027de229e115e6ad83326101a7ed6aa5ebf3d882",
+      "bytes": 7523654
+    },
+    "grid_dataset/net_case14.pkl": {
+      "sha256": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+      "bytes": 73503
+    },
+    "grid_dataset/scenarios_input.parquet": {
+      "sha256": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+      "bytes": 29763473
+    },
+    "grid_dataset/grid_results_50pct.parquet": {
+      "sha256": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6",
+      "bytes": 979193
+    }
+  },
+  "source_scripts": {
+    "config.py": {
+      "sha256": "bf9dd6022f5d8128251c6a9a462c4af0872187e6758d582dd228845952ee1be7",
+      "bytes": 1392
+    },
+    "project_paths.py": {
+      "sha256": "ab8ea726af646c20230e0ad6516b989b1c5e22598dc66610d77aa99df60551e3",
+      "bytes": 551
+    },
+    "experiment_config.py": {
+      "sha256": "9da6a1f63d51cefd1c4d7d5b55af9a2d0eacd0cdf74be3d7c431d965046397e3",
+      "bytes": 585
+    },
+    "step_final_part_a.py": {
+      "sha256": "b5f21d5aaf088008306e3ca785c141c0c5486cba9d57a29a7b79f3d84753608e",
+      "bytes": 2587
+    },
+    "step_final_part_b.py": {
+      "sha256": "ca78bde06111922b085838c39fdc73894e4eafc71d5db53b6b8a3f10c6343387",
+      "bytes": 14874
+    },
+    "step6_train_pignn.py": {
+      "sha256": "a15a0463134408b1c4738d196c4796281bbd260f74731bda5feb474c22ec501a",
+      "bytes": 15208
+    },
+    "step_final_part_c.py": {
+      "sha256": "78905f3080895380fbf1c03ed845a8af05b1cfab0eff3544ed880567df242283",
+      "bytes": 27553
+    },
+    "step7_train_rl.py": {
+      "sha256": "f32eb88d180d9bf44cb81b50e856bc348079e83632ebde24541c4243cf81bcee",
+      "bytes": 12338
+    },
+    "step_final_part_d_e.py": {
+      "sha256": "ce3e00b9cb1c4e6e8466ef19b665e9ffd2d414a38321ae3af2c9eb7c79525377",
+      "bytes": 17916
+    },
+    "step_final_part_f.py": {
+      "sha256": "629032cec31546065ee6ad989493d43333e70b83494efd600c93d75981f1c193",
+      "bytes": 9341
+    },
+    "build_simulator_cache.py": {
+      "sha256": "f31df440721782c4a49c71a556b5b7979f0351ec0265e3359dba6488cd4b739c",
+      "bytes": 6324
+    },
+    "add_24h_to_cache.py": {
+      "sha256": "da90f3a7a1a570e3c01f791f85ce5acaada94011510074522eae6f25a9826977",
+      "bytes": 3969
+    },
+    "generate_claims_register_from_results.py": {
+      "sha256": "a0a1ee4224f63592079ee4029356fea98951f0bfa9548e63b05839104cebd23e",
+      "bytes": 3464
+    },
+    "audit_run.py": {
+      "sha256": "fadeb6f9befad554ee539c63dc46b9760b9861f3bcce1b7b84429a36c3829036",
+      "bytes": 2314
+    },
+    "run_project_tests.py": {
+      "sha256": "83ec18ece5475113b1d7307d0cfdd3f271102bb0a7791cb1b10807bf34416fc3",
+      "bytes": 299
+    },
+    "tests/test_simulator.py": {
+      "sha256": "379df437ba6391e5becd408594e2434927d963f248787f24f1c1f1f491f2c84c",
+      "bytes": 7336
+    },
+    "tests/test_api_server.py": {
+      "sha256": "5ca2a608d70a8a584dead3aba0ba3491b71df464c92a60a937a1d904314508d3",
+      "bytes": 2037
+    },
+    "refresh_run_models.py": {
+      "sha256": "d5fcdaeb2d5f43e684832372d8530dd5338f543a59d9dd214e428bccd5599148",
+      "bytes": 3741
+    },
+    "api_server.py": {
+      "sha256": "d38bb5e50f80708aa6998e5948b26b65e74a96f69708f14bab173e2f2513fb43",
+      "bytes": 5028
+    },
+    "app_simulator.py": {
+      "sha256": "417f0cecfabcd686d89c2eefcc3155d259ee176eb4d90caa1cb9814af9ca062c",
+      "bytes": 24387
+    },
+    "README.md": {
+      "sha256": "8ebcffe37e8e14ba8685a454091b89163b3a9ac4c87e88fcfbd9b1ed40614cf3",
+      "bytes": 5524
+    }
+  },
+  "steps": [
+    {
+      "name": "A: branch audit",
+      "script": "step_final_part_a.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_a.log"
+    },
+    {
+      "name": "B: data sensitivity",
+      "script": "step_final_part_b.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_b.log"
+    },
+    {
+      "name": "C0: train GNN checkpoints",
+      "script": "step6_train_pignn.py",
+      "exit_code": 0,
+      "log": "logs\\step6_train_pignn.log"
+    }
+  ],
+  "failure": "Stopped after validation showed the trial physics-loss weight (0.1) underperformed; trial artifacts retained for audit.",
+  "completed_at_utc": "2026-10-27T17:51:12.0498525Z"
+}

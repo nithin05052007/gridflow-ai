@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "objective": "Validation-selected Ridge residual GNN for voltage estimation; Ridge is retained for intact-grid operation",
+  "evaluated_at_utc": "2026-10-28T03:14:34.580540+00:00",
+  "evaluation_note": "Test topologies are excluded from training and validation, but this benchmark was inspected in earlier project development. Routing was proposed after first test inspection and then checked on validation; new external evaluation remains necessary.",
+  "input_hashes": {
+    "net_case14.pkl": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+    "scenarios_input.parquet": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+    "grid_results_50pct.parquet": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6"
+  },
+  "source_hashes": {
+    "optimize_state_estimation.py": "057dd70c3baf3538dd26e06ac4cc4eace832b1cac477a20d7e56673cb5831a9a",
+    "hybrid_voltage_estimator.py": "2ea6f59296bfa199b0b2509fc84577c79ea04ceca21eafbebc2b87f7199e626b"
+  },
+  "device": "cpu",
+  "training_outage_codes": [
+    2,
+    3,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13,
+    14,
+    17
+  ],
+  "validation_outage_codes": [
+    1,
+    7,
+    16
+  ],
+  "heldout_test_outage_codes": [
+    0,
+    4,
+    8,
+    12,
+    15,
+    19
+  ],
+  "excluded_unsolvable_outage_codes": [
+    18
+  ],
+  "training_outage_snapshots_per_topology_max": 250,
+  "validation_outage_snapshots_per_topology_max": 160,
+  "final_test_snapshots_per_topology_max": 200,
+  "ridge_alpha_selected_on_validation": 1.0,
+  "correction_shrink_selected_on_validation": 0.75,
+  "seed_results": [
+    {
+      "seed": 42.0,
+      "best_epoch": 15.0,
+      "best_validation_rmse_pu": 0.003919617218951
+    },
+    {
+      "seed": 123.0,
+      "best_epoch": 18.0,
+      "best_validation_rmse_pu": 0.0036761600440967
+    },
+    {
+      "seed": 456.0,
+      "best_epoch": 18.0,
+      "best_validation_rmse_pu": 0.0035529712300647
+    }
+  ],
+  "files": [
+    "evidence\\correction_validation_tuning.csv",
+    "evidence\\heldout_topology_metrics.csv",
+    "evidence\\heldout_topology_summary.csv",
+    "evidence\\intact_routing_validation.csv",
+    "evidence\\intact_test_metrics.csv",
+    "evidence\\ridge_validation_tuning.csv",
+    "evidence\\training_seeds.csv"
+  ]
+}

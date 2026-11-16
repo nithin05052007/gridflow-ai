@@ -1,0 +1,19 @@
+Training PPO candidates and selecting by the separate 2020-Q1 validation period...
+  seed=42: validation mean reward=-0.4447, violations=158
+  seed=123: validation mean reward=-0.4452, violations=136
+  seed=456: validation mean reward=-0.4893, violations=112
+Selected validation-best PPO seed 42 and saved the controller.
+
+Evaluating No-Control, Rule-Based, and PPO on 50 test episodes...
+
+=======================================================
+  RL VOLTAGE CONTROLLER TEST BENCHMARK RESULTS
+=======================================================
+   Policy  Total Violations  Mean Reward  Lowest Voltage
+     NONE                15    -0.000361        0.943959
+HEURISTIC                 0    -0.186000        0.943959
+      PPO                 6    -0.310821        0.943959
+
+Saved RL evaluation results -> D:\gridflow ai\results\runs\20261027T175116Z\evidence\rl_controller_results.csv
+
+--- STDERR ---

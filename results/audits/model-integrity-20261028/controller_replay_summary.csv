@@ -1,0 +1,5 @@
+model,violation_cases,bus_violations,min_voltage,curtail_sum_MW
+API default PPO,2,3,0.9469747984291504,0.0
+Audited PPO,2,3,0.9461892386801449,0.0
+Fixed +0.01 pu rule,0,0,0.9553739186534213,0.0
+No control,5,7,0.9445301816955703,0.0

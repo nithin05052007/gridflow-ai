@@ -1,0 +1,8 @@
+source_file,read_error,recovered_body_bytes
+caltech/California_Garage_01/2-39-78-360-2020-03-06T00-03-08-606001.csv.gz,BadGzipFile: Not a gzipped file (b'.\xae'),250295
+caltech/California_Garage_01/2-39-78-367-2020-02-26T18-42-33-976063.csv.gz,BadGzipFile: Not a gzipped file (b'\x95\xc1'),481462
+caltech/California_Garage_01/2-39-79-383-2020-02-26T14-48-10-450989.csv.gz,BadGzipFile: Not a gzipped file (b'\xceq'),1535600
+caltech/California_Garage_01/2-39-83-386-2019-01-18T03-56-49-298493.csv.gz,BadGzipFile: Not a gzipped file (b'\xdc\x17'),11471
+caltech/California_Garage_01/2-39-89-25-2018-10-26T02-19-48-538375.csv.gz,BadGzipFile: Not a gzipped file (b'\x8d\x03'),85879
+caltech/California_Garage_01/2-39-91-437-2019-02-04T16-26-55-620829.csv.gz,BadGzipFile: Not a gzipped file (b'\xf8\xd4'),654907
+caltech/California_Garage_01/2-39-92-436-2019-01-25T22-35-39-244738.csv.gz,BadGzipFile: Not a gzipped file (b'\xd5\xee'),320438

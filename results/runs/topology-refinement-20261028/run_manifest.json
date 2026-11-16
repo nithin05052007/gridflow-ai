@@ -1,0 +1,111 @@
+{
+  "run_id": "topology-refinement-20261028",
+  "status": "complete",
+  "objective": "Measure effect of broader training outage diversity on predeclared held-out topologies",
+  "completed_at_local": "2026-10-28T00:52:18.4955295+05:30",
+  "python_executable": "D:\\gridflow ai\\venv\\Scripts\\python.exe",
+  "training_epochs": 25,
+  "seeds": [
+    42
+  ],
+  "training_topology_codes": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17
+  ],
+  "failed_training_topology_codes": [
+    18
+  ],
+  "heldout_topology_codes": [
+    0,
+    4,
+    8,
+    12,
+    15,
+    19
+  ],
+  "inputs": {
+    "grid_dataset/scenarios_input.parquet": {
+      "sha256": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+      "bytes": 29763473
+    },
+    "grid_dataset/grid_results_50pct.parquet": {
+      "sha256": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6",
+      "bytes": 979193
+    },
+    "grid_dataset/net_case14.pkl": {
+      "sha256": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+      "bytes": 73503
+    }
+  },
+  "sources": {
+    "experiment_config.py": {
+      "sha256": "9da6a1f63d51cefd1c4d7d5b55af9a2d0eacd0cdf74be3d7c431d965046397e3",
+      "bytes": 585
+    },
+    "step6_train_pignn.py": {
+      "sha256": "19a8047fef7a2c2e173a100018cc8ab12aa186e407b5a8097a38720f6280c0ad",
+      "bytes": 18974
+    },
+    "step_final_part_c.py": {
+      "bytes": 27661,
+      "sha256": "ecc6bc31d7465e10a30ddcdcb763f278dfdec6a6da937b01cd02761fe81e4fa1"
+    }
+  },
+  "outputs": {
+    "evidence\\latency.csv": {
+      "bytes": 807,
+      "sha256": "37663c172d2b2ee2a56d96aae3d1d3b871152df76ed22ed832717efa8142a481"
+    },
+    "evidence\\branch_table.csv": {
+      "bytes": 2221,
+      "sha256": "69e00fa755ca09b462a9ba7cd1e9c63d5e5408b4bfb5b42af5ac090150469df6"
+    },
+    "evidence\\leave_branches_out.csv": {
+      "bytes": 2546,
+      "sha256": "5840aa475b88f8e910c3cb565bcbf052bc28f95e87890fe2f8126af23ba1d558"
+    },
+    "evidence\\mlp_diagnostics.csv": {
+      "bytes": 568,
+      "sha256": "bd0f5854176b675237fce8a71efeaace052b4c7357c91da24f3d1b8e2602ca01"
+    },
+    "models\\physics-informed_gnn.pt": {
+      "bytes": 45689,
+      "sha256": "02d1ac2e0f4d37c59ca6e134f1ba7427492af729030662af1cf7b25b7c3ce835"
+    },
+    "README.md": {
+      "bytes": 1976,
+      "sha256": "3b6c089c2cbca52fda744c31e012a6b54f0d1d3b28f8815f383715a1bddb985c"
+    },
+    "evidence\\gnn_pignn_results.csv": {
+      "bytes": 199,
+      "sha256": "54bc65cbbe372539998ffbc05a995bc21f3f70806912e81244c75fd5e01422b4"
+    },
+    "evidence\\partial_obs_noise.csv": {
+      "bytes": 496,
+      "sha256": "983e345971a0f84e0d52e68a19fbb34ced5a1af8af248b5e072cf8a34edcb636"
+    },
+    "models\\standard_gnn.pt": {
+      "bytes": 45481,
+      "sha256": "acac058e685710d0080c16b50e1d53c4b0629eb272998865125d0f22d75e1e95"
+    },
+    "evidence\\gnn_heldout_topology_results.csv": {
+      "bytes": 1157,
+      "sha256": "71db6b0afc5486af1acb629cf891bce3c16c0e648a28c5c99771030e5d1d3aa6"
+    },
+    "evidence\\outage_models.csv": {
+      "bytes": 5748,
+      "sha256": "ae14efaf0752e229412bf73407a2cad3d62614225eefddbb80d8dcb90cf35257"
+    }
+  }
+}

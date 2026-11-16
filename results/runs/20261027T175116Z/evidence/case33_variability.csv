@@ -1,0 +1,5 @@
+Network,Penetration,Target_EV_MW,Total_Solves,Violation_Pct,Min_Voltage_pu,Mean_Voltage_pu,Max_Voltage_pu,Transfer_Status
+IEEE 33-Bus Feeder,5% EV,0.18575,150,100.0,0.9109790409965554,0.9481813025768973,1.0,Transfers: High EV penetration collapses distribution lateral voltages
+IEEE 33-Bus Feeder,15% EV,0.5572499999999999,150,100.0,0.9067240471491654,0.9476291096061861,1.0,Transfers: High EV penetration collapses distribution lateral voltages
+IEEE 33-Bus Feeder,30% EV,1.1144999999999998,150,100.0,0.9002588252969522,0.9467948638411833,1.0,Transfers: High EV penetration collapses distribution lateral voltages
+IEEE 33-Bus Feeder,50% EV,1.8575,150,100.0,0.8914768238372043,0.9456710802188187,1.0,Transfers: High EV penetration collapses distribution lateral voltages

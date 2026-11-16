@@ -1,0 +1,36 @@
+test_control_endpoint_returns_a_trained_policy_action_or_clear_unavailable (test_api_server.TestApiContract) ... ok
+test_control_rejects_wrong_voltage_vector_size (test_api_server.TestApiContract) ... ok
+test_estimator_does_not_silently_substitute_another_outage (test_api_server.TestApiContract) ... ok
+test_estimator_identifies_cached_ac_source (test_api_server.TestApiContract) ... ok
+test_health_reports_loaded_artifacts (test_api_server.TestApiContract) ... ok
+test_export_matches_research_predictions_on_every_heldout_topology (test_improved_estimators.TestImprovedEstimators) ... ok
+test_intact_routing_matches_saved_ridge (test_improved_estimators.TestImprovedEstimators) ... ok
+test_islanded_case_is_rejected (test_improved_estimators.TestImprovedEstimators) ... ok
+test_live_api_reports_model_inference (test_improved_estimators.TestImprovedEstimators) ... ok
+test_mlp_api_matches_saved_evaluation (test_improved_estimators.TestImprovedEstimators) ... ok
+test_nonfinite_and_wrong_length_loads_are_rejected (test_improved_estimators.TestImprovedEstimators) ... ok
+test_01_intact_zero_penetration (test_simulator.TestGridFlowSimulator) ... ok
+test_02_intact_10pct_penetration (test_simulator.TestGridFlowSimulator) ... ok
+test_03_intact_30pct_penetration (test_simulator.TestGridFlowSimulator) ... ok
+test_04_intact_50pct_penetration (test_simulator.TestGridFlowSimulator) ... ok
+test_05_monotonicity_across_penetrations (test_simulator.TestGridFlowSimulator) ... ok
+test_06_line_0_outage_severity (test_simulator.TestGridFlowSimulator) ... ok
+test_07_line_1_outage (test_simulator.TestGridFlowSimulator) ... ok
+test_08_line_2_outage (test_simulator.TestGridFlowSimulator) ... ok
+test_09_transformer_0_outage (test_simulator.TestGridFlowSimulator) ... ok
+test_10_transformer_2_outage (test_simulator.TestGridFlowSimulator) ... ok
+test_11_tuned_rule_boost (test_simulator.TestGridFlowSimulator) ... ok
+test_12_cached_control_case_is_not_mislabeled_as_trained_ppo (test_simulator.TestGridFlowSimulator) ... ok
+test_13_case33_intact_zero_penetration (test_simulator.TestGridFlowSimulator) ... ok
+test_14_case33_lateral_voltage_drop (test_simulator.TestGridFlowSimulator) ... ok
+test_15_case33_reconfiguration (test_simulator.TestGridFlowSimulator) ... ok
+test_16_case33_substation_boost_rule (test_simulator.TestGridFlowSimulator) ... ok
+test_17_cache_completeness (test_simulator.TestGridFlowSimulator) ... ok
+test_18_physical_voltage_bounds (test_simulator.TestGridFlowSimulator) ... ok
+test_19_lookup_latency (test_simulator.TestGridFlowSimulator) ... ok
+test_20_model_approximation_consistency (test_simulator.TestGridFlowSimulator) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.522s
+
+OK

@@ -1,0 +1,114 @@
+{
+  "note": "Recreated from existing settings because original tabular checkpoints were not saved; no tuning",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "training_rows": 3563,
+  "solver_counts": [
+    {
+      "code": null,
+      "attempted": 2915,
+      "valid": 2915
+    },
+    {
+      "code": 1,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 2,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 3,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 5,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 6,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 7,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 9,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 10,
+      "attempted": 50,
+      "valid": 48
+    },
+    {
+      "code": 11,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 13,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 14,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 16,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 17,
+      "attempted": 50,
+      "valid": 50
+    },
+    {
+      "code": 0,
+      "attempted": 100,
+      "valid": 82
+    },
+    {
+      "code": 4,
+      "attempted": 100,
+      "valid": 100
+    },
+    {
+      "code": 8,
+      "attempted": 100,
+      "valid": 100
+    },
+    {
+      "code": 12,
+      "attempted": 100,
+      "valid": 100
+    },
+    {
+      "code": 15,
+      "attempted": 100,
+      "valid": 100
+    },
+    {
+      "code": 19,
+      "attempted": 100,
+      "valid": 100
+    }
+  ],
+  "oracle_note": "Topology-specific oracle trains on the evaluation topology at training dates; not an unseen-topology competitor"
+}

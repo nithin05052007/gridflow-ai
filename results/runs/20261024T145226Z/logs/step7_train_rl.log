@@ -1,0 +1,16 @@
+Initializing GridVoltageEnv and training PPO agent...
+PPO Agent trained and saved successfully.
+
+Evaluating No-Control, Rule-Based, and PPO on 50 test episodes...
+
+=======================================================
+  RL VOLTAGE CONTROLLER TEST BENCHMARK RESULTS
+=======================================================
+   Policy  Total Violations  Mean Reward  Lowest Voltage
+     NONE                14    -0.000355        0.943959
+HEURISTIC                 5    -0.100087        0.943959
+      PPO                 0    -0.412327        0.952277
+
+Saved RL evaluation results -> D:\gridflow ai\results\runs\20261024T145226Z\evidence\rl_controller_results.csv
+
+--- STDERR ---

@@ -1,0 +1,55 @@
+Evaluated train topology=None, n=2915
+Evaluated train topology=2, n=250
+Evaluated train topology=3, n=250
+Evaluated train topology=5, n=250
+Evaluated train topology=6, n=250
+Evaluated train topology=9, n=250
+Evaluated train topology=10, n=241
+Evaluated train topology=11, n=250
+Evaluated train topology=13, n=250
+Evaluated train topology=14, n=250
+Evaluated train topology=17, n=250
+Evaluated val topology=None, n=428
+Evaluated val topology=1, n=160
+Evaluated val topology=7, n=160
+Evaluated val topology=16, n=160
+Evaluated test topology=None, n=200
+Evaluated test topology=0, n=198
+Evaluated test topology=4, n=200
+Evaluated test topology=8, n=200
+Evaluated test topology=12, n=200
+Evaluated test topology=15, n=200
+Evaluated test topology=19, n=200
+AC verification topology=None: 100/200
+AC verification topology=None: 200/200
+AC verification topology=0: 100/198
+AC verification topology=4: 100/200
+AC verification topology=4: 200/200
+AC verification topology=8: 100/200
+AC verification topology=8: 200/200
+AC verification topology=12: 100/200
+AC verification topology=12: 200/200
+AC verification topology=15: 100/200
+AC verification topology=15: 200/200
+AC verification topology=19: 100/200
+AC verification topology=19: 200/200
+Label verification: code convention  valid  attempted  max_label_difference   label_RMSE
+None     signed    200        200          1.687332e-03 4.954350e-04
+None    clipped    200        200          5.870750e-08 1.420265e-08
+   0     signed    198        198          3.340075e-08 1.396255e-08
+   4     signed    200        200          5.290793e-08 1.382346e-08
+   8     signed    200        200          5.744813e-08 1.432615e-08
+  12     signed    200        200          5.784965e-08 1.527770e-08
+  15     signed    200        200          2.980380e-08 1.368423e-08
+  19     signed    200        200          5.594923e-08 1.368874e-08
+Test means:                          R2  temporal_R2      RMSE   PQ_RMSE
+model                                                       
+Corrected MLP      0.824942     0.427135  0.006771  0.008444
+Historical GNN     0.360231    -2.564804  0.013217  0.015693
+Historical PI-GNN  0.495645    -0.426921  0.011719  0.010688
+Linear AC          0.952720     0.828738  0.002615  0.003262
+Physics GNN        0.988077     0.936960  0.001194  0.001490
+Previous hybrid    0.876602     0.546620  0.005644  0.007036
+Ridge              0.833405     0.438943  0.006576  0.008202
+Training bus mean  0.627659    -0.416557  0.010082  0.012574
+Integrity: {'fixed_voltage_buses_1based': [1, 2, 3, 6, 8], 'training_constant_input_columns': [0, 1, 2, 5, 6, 7, 10, 14, 15, 16, 19, 20, 21, 24], 'ridge_scaler_mean_max_difference': 0.0, 'reference_vm_max_difference': 0.0, 'date_ranges': {'train': {'start': '2018-05-01 00:30:00+00:00', 'end': '2019-12-31 19:00:00+00:00', 'n': 2915}, 'val': {'start': '2020-01-01 00:00:00+00:00', 'end': '2020-03-31 22:15:00+00:00', 'n': 428}, 'test': {'start': '2020-04-01 03:15:00+00:00', 'end': '2020-12-05 01:00:00+00:00', 'n': 1164}}, 'input_hashes_match': True, 'unchanged_protected_files': True}

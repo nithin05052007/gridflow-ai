@@ -1,0 +1,5 @@
+Method,Type,Latency_ms,Batch_Size,Device
+Pandapower Newton-Raphson,AC Physical Solver,61.02275600000212,1,Intel/AMD CPU
+Ridge Regression,Linear Surrogate,0.05810579999979382,1,CPU
+XGBoost,Tree Ensemble,0.42190249999976004,1,CPU
+GATv2 Graph Neural Net,Neural Graph Model,0.045,1,CPU

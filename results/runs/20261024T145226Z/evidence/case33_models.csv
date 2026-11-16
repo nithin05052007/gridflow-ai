@@ -1,0 +1,3 @@
+Regime,Model,RMSE_pu,R2,R2_95CI,NearLimit_RMSE
+Intact 33-Bus Grid,Ridge Regression,5.884384738545847e-05,0.999996667153759,"[1.0000, 1.0000]",3.0207897300447663e-05
+"Reconfigured N-1 Outage (Line 6 open, Tie 32 closed)","Ridge (Intact-trained, Static)",0.0151714773886042,0.6115608104694314,"[0.6054, 0.6179]",0.0170230002988599

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GridFlow-AI: Master Study Guide & Viva Reference</title>
+<style>
+  :root {
+    --primary: #1a73e8;
+    --primary-bg: #e8f0fe;
+    --text: #202124;
+    --text-muted: #5f6368;
+    --border: #dadce0;
+    --bg: #ffffff;
+    --card-bg: #f8f9fa;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.65;
+    color: var(--text);
+    background: #f1f3f4;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: var(--bg);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(60,64,67,.15);
+  }
+  h1 { color: #174ea6; border-bottom: 2px solid var(--border); padding-bottom: 12px; margin-top: 0; }
+  h2 { color: #1a73e8; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 36px; }
+  h3 { color: #202124; margin-top: 24px; }
+  .badge { display: inline-block; padding: 4px 10px; background: var(--primary-bg); color: var(--primary); font-weight: bold; border-radius: 16px; font-size: 0.85em; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95em; }
+  th, td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
+  th { background-color: var(--card-bg); font-weight: 600; color: #3c4043; }
+  tr:nth-child(even) { background-color: #fbfbfb; }
+  code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.9em; color: #d93025; }
+  pre { background: #202124; color: #f8f9fa; padding: 16px; border-radius: 8px; overflow-x: auto; font-family: Consolas, monospace; font-size: 0.9em; line-height: 1.45; }
+  blockquote { border-left: 4px solid var(--primary); background: var(--primary-bg); margin: 16px 0; padding: 12px 20px; border-radius: 0 8px 8px 0; color: #174ea6; font-style: italic; }
+  .toc { background: var(--card-bg); border: 1px solid var(--border); padding: 20px 24px; border-radius: 8px; margin-bottom: 30px; }
+  .toc ul { margin: 0; padding-left: 20px; }
+  .toc li { margin: 6px 0; }
+  .toc a { color: var(--primary); text-decoration: none; font-weight: 500; }
+  .toc a:hover { text-decoration: underline; }
+  .formula-box { background: #eef3fc; border: 1px solid #c7dcfa; padding: 14px; border-radius: 8px; text-align: center; font-size: 1.1em; font-weight: 500; margin: 16px 0; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>⚡ GridFlow-AI: Master Study Guide & Viva Reference</h1>
+  <p><span class="badge">Reference Guide</span> <em>Keep this tab open while asking questions in the chat!</em></p>
+
+  <div class="toc">
+    <strong>📋 Quick Navigation</strong>
+    <ul>
+      <li><a href="#sec1">1. Project Overview in Plain English</a></li>
+      <li><a href="#sec2">2. The Dataset, 59.6 kW Cap & Decimation</a></li>
+      <li><a href="#sec3">3. Power Systems Basics: Slack, PV, and PQ Buses</a></li>
+      <li><a href="#sec4">4. IEEE 14-Bus vs IEEE 33-Bus Systems</a></li>
+      <li><a href="#sec5">5. The 9 Models Used in this Project</a></li>
+      <li><a href="#sec6">6. Key Numerical Results (Exam Numbers)</a></li>
+      <li><a href="#sec7">7. Top Viva Questions & Winning Answers</a></li>
+    </ul>
+  </div>
+
+  <h2 id="sec1">1. Project Overview in Plain English</h2>
+  <p><strong>The Real-World Problem:</strong> Electric vehicles (EVs) draw heavy power (kW). When dozens of commuters plug in at once (e.g., 9:00 AM weekday arrivals), local grid lines get overloaded. This causes the electrical pressure (<strong>Voltage</strong>) to drop below the safe regulatory limit (&lt; 0.95 pu), threatening transformer burnouts and blackouts. Traditional power flow solvers (Newton-Raphson) take over 60 ms to calculate grid states, which is far too slow for real-time control.</p>
+  <p><strong>Our Solution:</strong></p>
+  <ul>
+    <li><strong>Surrogate AI Model:</strong> We use a <strong>Graph Attention Network (GATv2 / PI-GATv2)</strong> that predicts grid voltages in <strong>1.91 ms (33× faster)</strong> and dynamically adapts when transmission lines break.</li>
+    <li><strong>Reinforcement Learning Controller:</strong> We deploy a <strong>PPO (Proximal Policy Optimization)</strong> agent that dynamically throttles EV charging rates in real time, cutting voltage violations from <strong>100% down to 34%</strong>.</li>
+  </ul>
+
+  <h2 id="sec2">2. The Dataset, 59.6 kW Cap & Decimation</h2>
+  <h3>A. ACN-Data (Caltech/JPL)</h3>
+  <ul>
+    <li>Real-world charging sessions collected from workplace EV garages at <strong>Caltech</strong> and <strong>NASA JPL</strong> across 2.5 years (2018–2020).</li>
+    <li>Recorded on a uniform <strong>15-minute grid</strong>.</li>
+    <li><strong>Critical Note:</strong> The numbers in the CSV are <strong>Active Power (kW)</strong>, NOT voltage. Voltage is the resulting grid pressure.</li>
+  </ul>
+
+  <h3>B. The 59.6 kW Winsorization Cap</h3>
+  <ul>
+    <li><strong>The Outlier:</strong> An uncleaned meter spike registered <strong>857.7 kW</strong> at <code>N_Wilson_Garage_01</code>.</li>
+    <li><strong>Why impossible:</strong> The garage only has 58 Level-2 chargers (~7 kW each). The physical ceiling is 406 kW. 857.7 kW was more than double the substation feed!</li>
+    <li><strong>Root Cause:</strong> A logger network queue froze and dumped accumulated hours into a single 15-minute bin.</li>
+    <li><strong>The Fix:</strong> Winsorized (capped) at <strong>59.6 kW</strong> (the 99.9th percentile across 90,128 steps, representing 8–10 concurrent cars charging during workday peaks). It eliminated corruption while preserving 99.9% of real variance.</li>
+  </ul>
+
+  <h3>C. Deterministic Decimation (How 90,128 became 4,507 Steps)</h3>
+  <ul>
+    <li>Solving AC power flow for 90,128 steps × 4 penetration levels = 360,512 solves (computationally prohibitive).</li>
+    <li>We downsampled <strong>1 in every 20 steps</strong> (<code>all_ts[::20]</code>), yielding exactly <strong>4,507 steps</strong>.</li>
+    <li><strong>The Coprime Math:</strong> <code>20 × 15 min = 300 min = 5 hours</code>. Since <code>gcd(5, 24) = 1</code>, a 5-hour jump naturally shifts across every hour of the 24-hour day across consecutive days (00:00, 05:00, 10:00... Day 2: 01:00, 06:00, 11:00...). We capture morning peaks, afternoon lulls, and overnight charging evenly.</li>
+  </ul>
+
+  <h2 id="sec3">3. Power Systems Basics: Slack, PV, and PQ Buses</h2>
+  <p>At every bus in an AC grid, there are 4 variables: <strong>P</strong> (Active Power), <strong>Q</strong> (Reactive Power), <strong>|V|</strong> (Voltage Magnitude), and <strong>θ</strong> (Phase Angle). Two must be known, and the solver finds the other two:</p>
+
+  <table>
+    <tr>
+      <th>Bus Type</th>
+      <th>Known (Inputs)</th>
+      <th>Solved (Outputs)</th>
+      <th>Real-World Role</th>
+    </tr>
+    <tr>
+      <td><strong>Slack Bus</strong> (Swing/Ref)</td>
+      <td>|V| = 1.06 pu, θ = 0°</td>
+      <td>P, Q</td>
+      <td>The "Infinite Sponge". Balances total power generation with total load plus unknown line heat losses. (Bus 1 in IEEE 14).</td>
+    </tr>
+    <tr>
+      <td><strong>PV Bus</strong> (Generator)</td>
+      <td>P, |V|</td>
+      <td>Q, θ</td>
+      <td>Power plants with automatic voltage regulators maintaining fixed terminal voltage. (Buses 2, 3, 6, 8).</td>
+    </tr>
+    <tr>
+      <td><strong>PQ Bus</strong> (Load Bus)</td>
+      <td>P, Q</td>
+      <td>|V|, θ</td>
+      <td><strong>Where EV chargers live.</strong> Consumers draw power (P, Q). As a result of high draw, line drops cause voltage |V| to sag below 0.95 pu.</td>
+    </tr>
+  </table>
+
+  <h2 id="sec4">4. IEEE 14-Bus vs IEEE 33-Bus Systems</h2>
+  <ul>
+    <li><strong>IEEE 14-Bus (Transmission):</strong> Meshed topology with redundant loops. Has 1 Slack, 4 PV generators, 9 PQ load buses. If one line trips (e.g. Line 6-13), electricity reroutes.</li>
+    <li><strong>IEEE 33-Bus (Distribution):</strong> Radial tree structure (no loops). 1 Substation Slack bus, 32 PQ load buses. High line resistance (R/X) means branch ends (Bus 18 & Bus 33) experience severe voltage sags under EV load.</li>
+  </ul>
+
+  <h2 id="sec5">5. The 9 Models Used in this Project</h2>
+  <ol>
+    <li><strong>Ridge Regression:</strong> Linear baseline. Wins on intact grids (R² = 0.9996).</li>
+    <li><strong>Ridge + Outage Indicator:</strong> Ridge with binary outage flags.</li>
+    <li><strong>Ridge Oracle:</strong> Theoretical upper bound (one dedicated Ridge model per topology).</li>
+    <li><strong>XGBoost:</strong> Non-linear decision tree ensemble.</li>
+    <li><strong>MLP:</strong> 3-layer deep neural network (128 → 64 → 14).</li>
+    <li><strong>GATv2:</strong> Graph Attention Network that dynamically adapts to grid line outages.</li>
+    <li><strong>PI-GATv2:</strong> GATv2 with Kirchhoff's Current Law (KCL) penalty in the loss function.</li>
+    <li><strong>PPO:</strong> Deep Reinforcement Learning agent controlling EV charging dispatch.</li>
+    <li><strong>SAC:</strong> Benchmark off-policy RL comparison.</li>
+  </ol>
+
+  <h2 id="sec6">6. Key Numerical Results (Exam Numbers)</h2>
+  <pre>
+Intact Grid Accuracy:        Ridge R² = 0.9996  |  GATv2 R² = 0.9984
+Line 6-13 Outage:            Ridge collapses to 0.5083  |  GATv2 holds 0.9976
+Inference Speed:             Newton-Raphson = 63.19 ms  |  GATv2 = 1.91 ms (33x faster)
+Voltage Violations:          100% (No control) -> 47% (Tuned Rule) -> 34% (PPO)
+Statistical Significance:    Wilcoxon Signed-Rank Test: W = 142.5, p = 1.18 x 10^-35
+N-1 Secure Hosting Capacity: 5% (Only achieved by PPO)
+  </pre>
+
+  <h2 id="sec7">7. Top Viva Questions & Winning Answers</h2>
+  <blockquote>
+    <strong>Q: Why did simple Ridge Regression beat your GNN on intact grids?</strong><br>
+    "Because around nominal operating points on an intact grid, AC power flow is smooth and well-approximated by linear sensitivity matrices (Jacobian). Ridge has fewer parameters and doesn't overfit. However, during an N-1 line outage, Ridge collapses to R² = 0.51, while GATv2 maintains R² = 0.9976 because it understands graph connectivity."
+  </blockquote>
+  <blockquote>
+    <strong>Q: What is the physical justification for your 59.6 kW cap?</strong><br>
+    "The raw dataset had an 857.7 kW spike caused by a logger queue dump. The facility only has 58 Level-2 chargers (~7 kW each), with a theoretical max of 406 kW. We capped at the 99.9th percentile (59.6 kW), which corresponds to 8-10 cars charging concurrently, matching campus workplace attendance without altering real variance."
+  </blockquote>
+</div>
+
+</body>
+</html>

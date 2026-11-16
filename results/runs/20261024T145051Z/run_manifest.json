@@ -1,0 +1,141 @@
+{
+  "run_id": "20261024T145051Z",
+  "started_at_utc": "2026-10-24T14:50:51.963441+00:00",
+  "status": "running",
+  "python_executable": "D:\\gridflow ai\\venv\\Scripts\\python.exe",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "random_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "package_versions": {
+    "pandapower": "3.5.4",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "torch": "2.13.0",
+    "torch-geometric": "2.8.0.post1",
+    "stable-baselines3": "2.9.0",
+    "xgboost": "3.2.0"
+  },
+  "inputs": {
+    "output_final/site_load_15min_clean.csv": {
+      "sha256": "ff32cab7128cab95e4f1db94027de229e115e6ad83326101a7ed6aa5ebf3d882",
+      "bytes": 7523654
+    },
+    "grid_dataset/net_case14.pkl": {
+      "sha256": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+      "bytes": 73503
+    },
+    "grid_dataset/scenarios_input.parquet": {
+      "sha256": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+      "bytes": 29763473
+    },
+    "grid_dataset/grid_results_50pct.parquet": {
+      "sha256": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6",
+      "bytes": 979193
+    }
+  },
+  "source_scripts": {
+    "config.py": {
+      "sha256": "bf9dd6022f5d8128251c6a9a462c4af0872187e6758d582dd228845952ee1be7",
+      "bytes": 1392
+    },
+    "project_paths.py": {
+      "sha256": "ab8ea726af646c20230e0ad6516b989b1c5e22598dc66610d77aa99df60551e3",
+      "bytes": 551
+    },
+    "step_final_part_a.py": {
+      "sha256": "cca8b77a58731d3811d46c08950cb0a6be0bd73efa3a73990661bf1a985c352b",
+      "bytes": 2125
+    },
+    "step_final_part_b.py": {
+      "sha256": "ca78bde06111922b085838c39fdc73894e4eafc71d5db53b6b8a3f10c6343387",
+      "bytes": 14874
+    },
+    "step6_train_pignn.py": {
+      "sha256": "2762b4a43e26de8699ff7ecdffff7b0b5a8482ef9f6cfb2a5878327317e0135e",
+      "bytes": 10833
+    },
+    "step_final_part_c.py": {
+      "sha256": "f74f1502e34475b6d105e23d90c8babbc7577682dd211ae05b4ca6820d45c49e",
+      "bytes": 23858
+    },
+    "step7_train_rl.py": {
+      "sha256": "cc6c1179d6e4c4b5e7563a4565e2e45a324f153eeb1d6b2f563261236dd73acd",
+      "bytes": 9750
+    },
+    "step_final_part_d_e.py": {
+      "sha256": "f1c20f4059270a5d2840eac4d3fed3cb5285d145fcbec773e073f6dfeedb21be",
+      "bytes": 16114
+    },
+    "step_final_part_f.py": {
+      "sha256": "7c5006ddc23f9520e8d31466881c8fd7a1e3ff46480113ccfa9dee52411336b0",
+      "bytes": 9645
+    },
+    "build_simulator_cache.py": {
+      "sha256": "f31df440721782c4a49c71a556b5b7979f0351ec0265e3359dba6488cd4b739c",
+      "bytes": 6324
+    },
+    "add_24h_to_cache.py": {
+      "sha256": "da90f3a7a1a570e3c01f791f85ce5acaada94011510074522eae6f25a9826977",
+      "bytes": 3969
+    },
+    "generate_claims_register_from_results.py": {
+      "sha256": "a0a1ee4224f63592079ee4029356fea98951f0bfa9548e63b05839104cebd23e",
+      "bytes": 3464
+    },
+    "audit_run.py": {
+      "sha256": "fadeb6f9befad554ee539c63dc46b9760b9861f3bcce1b7b84429a36c3829036",
+      "bytes": 2314
+    },
+    "run_project_tests.py": {
+      "sha256": "83ec18ece5475113b1d7307d0cfdd3f271102bb0a7791cb1b10807bf34416fc3",
+      "bytes": 299
+    },
+    "tests/test_simulator.py": {
+      "sha256": "379df437ba6391e5becd408594e2434927d963f248787f24f1c1f1f491f2c84c",
+      "bytes": 7336
+    },
+    "tests/test_api_server.py": {
+      "sha256": "30a2315e767cc8b8d770f643b37089f7ec62113239e85a515988d59c7527e30d",
+      "bytes": 2082
+    }
+  },
+  "steps": [
+    {
+      "name": "A: branch audit",
+      "script": "step_final_part_a.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_a.log"
+    },
+    {
+      "name": "B: data sensitivity",
+      "script": "step_final_part_b.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_b.log"
+    },
+    {
+      "name": "C0: train GNN checkpoints",
+      "script": "step6_train_pignn.py",
+      "exit_code": 0,
+      "log": "logs\\step6_train_pignn.log"
+    },
+    {
+      "name": "C: outage, robustness, and latency evaluation",
+      "script": "step_final_part_c.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_c.log"
+    },
+    {
+      "name": "D0: train PPO checkpoint",
+      "script": "step7_train_rl.py",
+      "exit_code": 0,
+      "log": "logs\\step7_train_rl.log"
+    }
+  ]
+}

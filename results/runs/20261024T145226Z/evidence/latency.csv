@@ -1,0 +1,11 @@
+Model,Batch_Size,Latency_ms,Device,Details
+Pandapower Newton-Raphson,1,98.18172849999883,CPU,Iterative Non-linear AC Solver
+Pandapower Newton-Raphson,64,6283.630623999925,CPU,Sequential CPU execution (no batching)
+Ridge Regression,1,0.1220813999998427,CPU,Closed-form GEMM dot product
+Ridge Regression,64,0.1363063000007969,CPU,Closed-form GEMM dot product
+XGBoost,1,0.9485729999996693,CPU,Tree traversal ensemble (50 trees)
+XGBoost,64,1.7649961999995867,CPU,Tree traversal ensemble (50 trees)
+MLP (64-32),1,0.12125759999980801,CPU,Feed-forward PyTorch/Sklearn
+MLP (64-32),64,0.2363071999998283,CPU,Feed-forward PyTorch/Sklearn
+GATv2 Graph Neural Net,1,2.670603000000483,CPU,Includes message-passing + LayerNorm
+GATv2 Graph Neural Net,64,5.542589399999997,CPU,Batched PyG disjoint block-diagonal

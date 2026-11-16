@@ -1,0 +1,22 @@
+Regime,Branch,Status,DefA_Samples,DefB_Samples,DefA_Peak_NoControl_Pct,DefA_Peak_TunedRule_Pct,DefA_Peak_PPO_Pct,DefA_Rule_Gain_Pts,DefA_PPO_Marginal_Gain_over_Rule_Pts,DefA_Total_PPO_Gain_Pts,DefB_WorstSample_NoControl_Pct,DefB_WorstSample_TunedRule_Pct,DefB_WorstSample_PPO_Pct,DefB_PPO_Marginal_Gain_over_Rule_Pts
+Intact Grid,None,Solved,10.0,10.0,36,50,43,14,-7,7,36,50,43,-7
+N-1 Outage: Line 1-2,Line 0,Solved,10.0,10.0,0,17,0,17,-17,0,0,17,0,-17
+N-1 Outage: Line 1-5,Line 1,Solved,10.0,10.0,22,50,29,28,-21,7,22,50,29,-21
+N-1 Outage: Line 2-3,Line 2,Solved,10.0,10.0,27,50,33,23,-17,6,27,50,33,-17
+N-1 Outage: Line 2-4,Line 3,Solved,10.0,10.0,20,50,23,30,-27,3,20,50,23,-27
+N-1 Outage: Line 2-5,Line 4,Solved,10.0,10.0,19,50,23,31,-27,4,19,50,23,-27
+N-1 Outage: Line 3-4,Line 5,Solved,10.0,10.0,28,50,33,22,-17,5,28,50,33,-17
+N-1 Outage: Line 4-5,Line 6,Solved,10.0,10.0,22,50,27,28,-23,5,22,50,27,-23
+N-1 Outage: Line 6-11,Line 7,Solved,10.0,10.0,9,46,8,37,-38,-1,9,46,8,-38
+N-1 Outage: Line 6-12,Line 8,Solved,10.0,10.0,6,50,12,44,-38,6,6,50,12,-38
+N-1 Outage: Line 6-13,Line 9,Solved,10.0,10.0,0,29,0,29,-29,0,0,29,0,-29
+N-1 Outage: Line 9-10,Line 10,Solved,10.0,10.0,1,23,3,22,-20,2,1,23,3,-20
+N-1 Outage: Line 9-14,Line 11,Solved,10.0,10.0,0,50,0,50,-50,0,0,50,0,-50
+N-1 Outage: Line 10-11,Line 12,Solved,10.0,10.0,21,50,21,29,-29,0,21,50,21,-29
+N-1 Outage: Line 12-13,Line 13,Solved,10.0,10.0,34,50,40,16,-10,6,34,50,40,-10
+N-1 Outage: Line 13-14,Line 14,Solved,10.0,10.0,0,50,0,50,-50,0,0,50,0,-50
+N-1 Outage: Transformer 4-7,Transformer 0,Solved,10.0,10.0,14,50,17,36,-33,3,14,50,17,-33
+N-1 Outage: Transformer 4-9,Transformer 1,Solved,10.0,10.0,20,50,24,30,-26,4,20,50,24,-26
+N-1 Outage: Transformer 5-6,Transformer 2,Solved,10.0,10.0,43,50,47,7,-3,4,43,50,47,-3
+N-1 Outage: Transformer 7-9,Transformer 4,Solved,10.0,10.0,0,36,0,36,-36,0,0,36,0,-36
+N-1 Secure Minimum (Worst Solved Outage),All Solved N-1,N-1 Secure Bound,,,0,17,0,17,-17,0,0,16,0,-17

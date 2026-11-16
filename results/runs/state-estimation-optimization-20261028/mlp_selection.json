@@ -1,0 +1,23 @@
+{
+  "selection": {
+    "regime": "intact_plus_training_outages",
+    "hidden": "(32,)",
+    "alpha": 0.001,
+    "validation_RMSE_pu": 0.0064465079718004255,
+    "iterations": 1200,
+    "convergence_warning": true
+  },
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "constant_outputs_fixed_from_training": [
+    0,
+    1,
+    2,
+    5,
+    7
+  ],
+  "test_not_used_for_selection": true
+}

@@ -1,0 +1,5 @@
+model,outage_code,mean_ms,p95_ms,repetitions,device,includes_model_loading
+Gated hybrid,-1,0.1527069999883679,0.17361999994136565,100,CPU,False
+Gated hybrid,8,10.489248000030784,11.01694499993755,100,CPU,False
+MLP ensemble,-1,1.057853000038449,1.1724500000582339,100,CPU,False
+MLP ensemble,8,1.1645899999984977,1.811745000304654,100,CPU,False

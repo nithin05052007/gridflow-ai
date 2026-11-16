@@ -1,0 +1,329 @@
+{
+  "run_id": "20261027T175116Z",
+  "started_at_utc": "2026-10-27T23:21:16.703917+05:30",
+  "status": "complete_with_recovery",
+  "python_executable": "D:\\gridflow ai\\venv\\Scripts\\python.exe",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "random_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "ppo_training_seeds": [
+    42,
+    123,
+    456
+  ],
+  "heldout_outage_code_indices": [
+    0,
+    4,
+    8,
+    12,
+    15,
+    19
+  ],
+  "package_versions": {
+    "pandapower": "3.5.4",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "torch": "2.13.0",
+    "torch-geometric": "2.8.0.post1",
+    "stable-baselines3": "2.9.0",
+    "xgboost": "3.2.0"
+  },
+  "inputs": {
+    "output_final/site_load_15min_clean.csv": {
+      "sha256": "ff32cab7128cab95e4f1db94027de229e115e6ad83326101a7ed6aa5ebf3d882",
+      "bytes": 7523654
+    },
+    "grid_dataset/net_case14.pkl": {
+      "sha256": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+      "bytes": 73503
+    },
+    "grid_dataset/scenarios_input.parquet": {
+      "sha256": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+      "bytes": 29763473
+    },
+    "grid_dataset/grid_results_50pct.parquet": {
+      "sha256": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6",
+      "bytes": 979193
+    }
+  },
+  "source_scripts": {
+    "config.py": {
+      "sha256": "bf9dd6022f5d8128251c6a9a462c4af0872187e6758d582dd228845952ee1be7",
+      "bytes": 1392
+    },
+    "project_paths.py": {
+      "sha256": "ab8ea726af646c20230e0ad6516b989b1c5e22598dc66610d77aa99df60551e3",
+      "bytes": 551
+    },
+    "experiment_config.py": {
+      "sha256": "9da6a1f63d51cefd1c4d7d5b55af9a2d0eacd0cdf74be3d7c431d965046397e3",
+      "bytes": 585
+    },
+    "step_final_part_a.py": {
+      "sha256": "b5f21d5aaf088008306e3ca785c141c0c5486cba9d57a29a7b79f3d84753608e",
+      "bytes": 2587
+    },
+    "step_final_part_b.py": {
+      "sha256": "ca78bde06111922b085838c39fdc73894e4eafc71d5db53b6b8a3f10c6343387",
+      "bytes": 14874
+    },
+    "step6_train_pignn.py": {
+      "sha256": "b0aae44a828105f664871075631b638c9d8de6f0b6fa4940255087bfc87f0e45",
+      "bytes": 15242
+    },
+    "step_final_part_c.py": {
+      "sha256": "78905f3080895380fbf1c03ed845a8af05b1cfab0eff3544ed880567df242283",
+      "bytes": 27553
+    },
+    "step7_train_rl.py": {
+      "sha256": "3df0866199e38f3ad67ee7476872a9cfb713965d6c75e6e8cc18b7964c2db023",
+      "bytes": 12173
+    },
+    "step_final_part_d_e.py": {
+      "sha256": "ce3e00b9cb1c4e6e8466ef19b665e9ffd2d414a38321ae3af2c9eb7c79525377",
+      "bytes": 17916
+    },
+    "step_final_part_f.py": {
+      "sha256": "629032cec31546065ee6ad989493d43333e70b83494efd600c93d75981f1c193",
+      "bytes": 9341
+    },
+    "build_simulator_cache.py": {
+      "sha256": "f31df440721782c4a49c71a556b5b7979f0351ec0265e3359dba6488cd4b739c",
+      "bytes": 6324
+    },
+    "add_24h_to_cache.py": {
+      "sha256": "da90f3a7a1a570e3c01f791f85ce5acaada94011510074522eae6f25a9826977",
+      "bytes": 3969
+    },
+    "generate_claims_register_from_results.py": {
+      "sha256": "a0a1ee4224f63592079ee4029356fea98951f0bfa9548e63b05839104cebd23e",
+      "bytes": 3464
+    },
+    "audit_run.py": {
+      "sha256": "fadeb6f9befad554ee539c63dc46b9760b9861f3bcce1b7b84429a36c3829036",
+      "bytes": 2314
+    },
+    "run_project_tests.py": {
+      "sha256": "83ec18ece5475113b1d7307d0cfdd3f271102bb0a7791cb1b10807bf34416fc3",
+      "bytes": 299
+    },
+    "tests/test_simulator.py": {
+      "sha256": "379df437ba6391e5becd408594e2434927d963f248787f24f1c1f1f491f2c84c",
+      "bytes": 7336
+    },
+    "tests/test_api_server.py": {
+      "sha256": "5ca2a608d70a8a584dead3aba0ba3491b71df464c92a60a937a1d904314508d3",
+      "bytes": 2037
+    },
+    "refresh_run_models.py": {
+      "sha256": "d5fcdaeb2d5f43e684832372d8530dd5338f543a59d9dd214e428bccd5599148",
+      "bytes": 3741
+    },
+    "api_server.py": {
+      "sha256": "d38bb5e50f80708aa6998e5948b26b65e74a96f69708f14bab173e2f2513fb43",
+      "bytes": 5028
+    },
+    "app_simulator.py": {
+      "sha256": "417f0cecfabcd686d89c2eefcc3155d259ee176eb4d90caa1cb9814af9ca062c",
+      "bytes": 24387
+    },
+    "README.md": {
+      "sha256": "8ebcffe37e8e14ba8685a454091b89163b3a9ac4c87e88fcfbd9b1ed40614cf3",
+      "bytes": 5524
+    }
+  },
+  "steps": [
+    {
+      "name": "A: branch audit",
+      "script": "step_final_part_a.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_a.log"
+    },
+    {
+      "name": "B: data sensitivity",
+      "script": "step_final_part_b.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_b.log"
+    },
+    {
+      "name": "C0: train GNN checkpoints",
+      "script": "step6_train_pignn.py",
+      "exit_code": 0,
+      "log": "logs\\step6_train_pignn.log"
+    },
+    {
+      "name": "C: outage, robustness, and latency evaluation",
+      "script": "step_final_part_c.py",
+      "exit_code": 0,
+      "log": "logs\\step_final_part_c.log"
+    },
+    {
+      "name": "D0: train PPO checkpoint",
+      "script": "step7_train_rl.py",
+      "exit_code": 0,
+      "log": "logs\\step7_train_rl.log"
+    },
+    {
+      "name": "D/E: controller and hosting-capacity evaluation (recovered)",
+      "script": "step_final_part_d_e.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "F: IEEE 33-bus evaluation (recovered)",
+      "script": "step_final_part_f.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "G: simulator cache (recovered)",
+      "script": "build_simulator_cache.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "G2: 24-hour cache profile (recovered)",
+      "script": "add_24h_to_cache.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "H: evidence-derived claims (recovered)",
+      "script": "generate_claims_register_from_results.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "I: compare with handoff claims (recovered)",
+      "script": "audit_run.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    },
+    {
+      "name": "J: regression and API contract checks (recovered)",
+      "script": "run_project_tests.py",
+      "exit_code": 0,
+      "execution": "manually resumed after desktop interruption"
+    }
+  ],
+  "recovery_note": "The parent run was interrupted after PPO evaluation. Steps D/E through J were resumed manually into this run directory and completed successfully. The leave-branches-out evidence was corrected to omit GNN scores because the checkpoint was not retrained within each fold. A separate topology-refinement run under results/runs/topology-refinement-20261028 retrained the GNN on 13 solved non-held-out outage topologies and evaluated the six predeclared held-out topologies.",
+  "follow_up_refinement": "results/runs/topology-refinement-20261028",
+  "completed_at_utc": "2026-10-27T19:06:18.8989749Z",
+  "outputs": {
+    "evidence\\case33_models.csv": {
+      "bytes": 336,
+      "sha256": "f4c267c6a39b3b121d63fe0b29c0750a9d8a11b625022377c89f691f6bafe8c3"
+    },
+    "models\\physics-informed_gnn.pt": {
+      "bytes": 45689,
+      "sha256": "7869797887c9beabc9eeb8eff14f5b832b58a6e01c4bbb4cd401504721b35dae"
+    },
+    "evidence\\claims_register.csv": {
+      "bytes": 1508,
+      "sha256": "af43a7d0e27bc9fd69d6720ab89f5cf4d525b75f59d4c257a92addd4ae33f2af"
+    },
+    "evidence\\mlp_diagnostics.csv": {
+      "bytes": 564,
+      "sha256": "43a17d1c91dbc874dcafc1c3e81373cb05754d4eb8e399a57c0a24b599a38082"
+    },
+    "models\\standard_gnn.pt": {
+      "bytes": 45481,
+      "sha256": "4de163fece10a173940f2acf4c56214fe1dfd78d60e328bf070d2c52559e5557"
+    },
+    "logs\\step_final_part_b.log": {
+      "bytes": 638,
+      "sha256": "a140b8a717f6c497ffcf2aa68269fcfc6d9ff08cf19b4e6e6f6e0e685b0129a6"
+    },
+    "evidence\\audit_summary.md": {
+      "bytes": 848,
+      "sha256": "5aa267503088f29458c4c829659e396297269ea98d83210d63633a62c55be368"
+    },
+    "evidence\\rl_controller_results.csv": {
+      "bytes": 201,
+      "sha256": "22cac415440636a0ad9c9d7ebc6be3734c80bdcb1b23672f34cd487c1410b343"
+    },
+    "evidence\\branch_table.csv": {
+      "bytes": 2221,
+      "sha256": "69e00fa755ca09b462a9ba7cd1e9c63d5e5408b4bfb5b42af5ac090150469df6"
+    },
+    "evidence\\controllers.csv": {
+      "bytes": 1125,
+      "sha256": "b52d89394c58093948a13a808ee0936293c0353cc77696436e6cc1e8287bae0c"
+    },
+    "evidence\\latency.csv": {
+      "bytes": 807,
+      "sha256": "ee2f1afff474711e9569b36a7fca70bf4fad6d38135529b9f80836fd9e1d59ae"
+    },
+    "evidence\\data_definitions.md": {
+      "bytes": 4460,
+      "sha256": "8d2994c1b0afced391c91e56ae2b52bc42420bcf8fa34d8fda7950136ecd188f"
+    },
+    "evidence\\case33_hosting_capacity.csv": {
+      "bytes": 181,
+      "sha256": "a666f0f34394578c38d13e4ee777e09104a3b4114df6d8f33ec3d02f39af0d96"
+    },
+    "models\\ppo_voltage_controller.zip": {
+      "bytes": 162305,
+      "sha256": "1bf7412de864f7eb26c4a4c6e9249171d14d60405bd517db4bb8be9ee41913fb"
+    },
+    "evidence\\leave_branches_out.csv": {
+      "bytes": 3172,
+      "sha256": "bface09b0ccdc94b6b8881015c7577fc3e3d213c96be6d34c77a13c8e62de69c"
+    },
+    "evidence\\simulator_cache.pkl": {
+      "bytes": 161056,
+      "sha256": "be4130980da45af1ab133f7403292e45057f5a06aa81691f1614b3d4454d61a3"
+    },
+    "evidence\\partial_obs_noise.csv": {
+      "bytes": 498,
+      "sha256": "f28dbaeea676eefb10b0352dc9fcea59c8af45fede61c40a3834d3fa5fe56089"
+    },
+    "evidence\\case33_variability.csv": {
+      "bytes": 775,
+      "sha256": "c993344f67551e3da30b658ad6db4f85fbbce4392801f15b29aed657a2c8abf8"
+    },
+    "evidence\\hosting_capacity.csv": {
+      "bytes": 1988,
+      "sha256": "92a76592c5e6ad9768f8043f2dba027754e0aa080ce616a2f4437bfd25eec3b4"
+    },
+    "evidence\\sensitivity.csv": {
+      "bytes": 1786,
+      "sha256": "6df9ac420558351f3123f660149823b54ffa94aa96b48cda1b23d5ad358c21e9"
+    },
+    "logs\\step7_train_rl.log": {
+      "bytes": 924,
+      "sha256": "64524ea5dca6d2a14d2fc832cbdebbd55a16379eb7441843e5cc4eed5352bb1e"
+    },
+    "logs\\step_final_part_c.log": {
+      "bytes": 1332,
+      "sha256": "e3751bebc304b29a32f0dc088c37dee4b13bf5e82c0afd3a9d302fd25932c394"
+    },
+    "evidence\\ppo_seed_selection.csv": {
+      "bytes": 129,
+      "sha256": "b0d09930ba222196cf63cb07145b2dbe47289db5dba32586efbc21d53d1b62b7"
+    },
+    "logs\\step_final_part_a.log": {
+      "bytes": 117,
+      "sha256": "2ffd2d807680f859ef50abb2b295affecafa77565209261abe546a93a44120ff"
+    },
+    "evidence\\gnn_pignn_results.csv": {
+      "bytes": 197,
+      "sha256": "79ea0ce981864121f5896db6be4e72f44bad5e2688c5ecd2526c6c6a59410c90"
+    },
+    "logs\\step6_train_pignn.log": {
+      "bytes": 1436,
+      "sha256": "ebdb3ef21867032fe18c8972f013d0141bc9179accc2af52381e50515a840171"
+    },
+    "evidence\\outage_models.csv": {
+      "bytes": 5737,
+      "sha256": "6a10abf561b85babe52ea0654ab3ff4632f9288accdcce29ee2a3fac50ef00b1"
+    }
+  }
+}

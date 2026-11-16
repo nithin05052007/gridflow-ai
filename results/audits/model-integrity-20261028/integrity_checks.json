@@ -1,0 +1,46 @@
+{
+  "fixed_voltage_buses_1based": [
+    1,
+    2,
+    3,
+    6,
+    8
+  ],
+  "training_constant_input_columns": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    24
+  ],
+  "ridge_scaler_mean_max_difference": 0.0,
+  "reference_vm_max_difference": 0.0,
+  "date_ranges": {
+    "train": {
+      "start": "2018-05-01 00:30:00+00:00",
+      "end": "2019-12-31 19:00:00+00:00",
+      "n": 2915
+    },
+    "val": {
+      "start": "2020-01-01 00:00:00+00:00",
+      "end": "2020-03-31 22:15:00+00:00",
+      "n": 428
+    },
+    "test": {
+      "start": "2020-04-01 03:15:00+00:00",
+      "end": "2020-12-05 01:00:00+00:00",
+      "n": 1164
+    }
+  },
+  "input_hashes_match": true,
+  "unchanged_protected_files": true
+}

@@ -1,0 +1,11 @@
+regime,hidden,alpha,validation_RMSE_pu,iterations,convergence_warning,seed
+intact,"(32,)",0.001,0.006487295991846824,703,False,
+intact,"(32,)",0.1,0.0065654137487755814,205,False,
+intact,"(64, 32)",0.001,0.006686088035812015,569,False,
+intact,"(64, 32)",0.1,0.006656673865058782,678,False,
+intact_plus_training_outages,"(32,)",0.001,0.0064465079718004255,1200,True,
+intact_plus_training_outages,"(32,)",0.1,0.006496230459295888,574,False,
+intact_plus_training_outages,"(64, 32)",0.001,0.00676012516559856,1200,True,
+intact_plus_training_outages,"(64, 32)",0.1,0.006836692878636798,559,False,
+intact_plus_training_outages,"(32,)",0.001,0.006323490938474109,1200,True,123.0
+intact_plus_training_outages,"(32,)",0.001,0.006549633805816159,1200,True,456.0

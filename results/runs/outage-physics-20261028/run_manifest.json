@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "evaluated_at_utc": "2026-10-28T13:24:16.428924+00:00",
+  "input_signature": {
+    "input_hashes": {
+      "net_case14.pkl": "ed63c0dfc948245f06172fa9ac4adf3d15fb89fbecc7c6946fc00332c3c6c727",
+      "scenarios_input.parquet": "09161867b3c8db29bfe1f4b0badb54aedf01faa2045e91999957cff6237f19ea",
+      "grid_results_50pct.parquet": "8c268468891bbac638ae9de668411ae98c9218bedc532fce48cc8beef4da3bc6"
+    },
+    "train_codes": [
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      17
+    ],
+    "val_codes": [
+      1,
+      7,
+      16
+    ],
+    "test_codes": [
+      0,
+      4,
+      8,
+      12,
+      15,
+      19
+    ],
+    "counts": [
+      250,
+      160,
+      200
+    ]
+  },
+  "selected": {
+    "shrink": 1.0,
+    "validation_rmse": 0.0005742968642152846
+  },
+  "seed_results": [
+    {
+      "seed": 42,
+      "best_epoch": 7,
+      "validation_rmse": 0.000613164680544287
+    },
+    {
+      "seed": 123,
+      "best_epoch": 6,
+      "validation_rmse": 0.0005273676943033934
+    },
+    {
+      "seed": 456,
+      "best_epoch": 8,
+      "validation_rmse": 0.0008073285571299493
+    }
+  ],
+  "reference": "Mean intact training-period voltages and angles; no outage labels used in electrical feature construction",
+  "test_status": "Reused internal benchmark; excluded from this run's fitting and numerical selection",
+  "source_sha256": {
+    "optimize_outage_models.py": "d29ca7813deec35bd17f5b4c73c431dc249a3e49485d3b2a31daba11af8bfb9f",
+    "physics_voltage_estimator.py": "ab72b2c90f128b7b094c4d989abd8a8b7638eed7144fb62fae36942502fad49b"
+  }
+}

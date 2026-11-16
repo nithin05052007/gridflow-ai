@@ -1,0 +1,37 @@
+{
+  "train": {
+    "rows": 58300,
+    "mean_EV_kW": 46.30748457019733,
+    "max_EV_kW": 321.9045207721169,
+    "zero_EV_fraction": 0.10521440823327616
+  },
+  "validation": {
+    "rows": 8547,
+    "mean_EV_kW": 52.35319539863299,
+    "max_EV_kW": 350.9886850655904,
+    "zero_EV_fraction": 0.16017316017316016
+  },
+  "test": {
+    "rows": 23281,
+    "mean_EV_kW": 26.526822702123475,
+    "max_EV_kW": 178.5843644448,
+    "zero_EV_fraction": 0.14947811520123705
+  },
+  "mlp_preprocessing": {
+    "input_scaler_mean_max_difference": 0.0,
+    "ignored_heldout_indicator_codes": [
+      0,
+      4,
+      8,
+      12,
+      15,
+      19
+    ],
+    "optimizer_iterations": [
+      1200,
+      1200,
+      1200
+    ]
+  },
+  "global_EV_max_timestamp": "2020-01-13 18:00:00+00:00"
+}

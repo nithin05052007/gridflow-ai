@@ -1,0 +1,7 @@
+Claim_ID,Category,Claim_Statement,Exact_Value,Evidence_File,Producing_Script,Verification_Status
+RUN-01,State estimation / intact,Ridge R2=0.997626; GATv2 R2=0.500313,Ridge R2=0.997626; GATv2 R2=0.500313,outage_models.csv,Derived from active run evidence,Derived from CSV; not an independent replication
+RUN-02,State estimation / line 6-13,Ridge R2=0.495982; GATv2 R2=0.185605; PI-GATv2 R2=0.238022,Ridge R2=0.495982; GATv2 R2=0.185605; PI-GATv2 R2=0.238022,outage_models.csv,Derived from active run evidence,Derived from CSV; not an independent replication
+RUN-03,Controller comparison,Rule violation episodes=0/200; PPO=2/200; PPO p=0.1797124948789997,Rule violation episodes=0/200; PPO=2/200; PPO p=0.1797124948789997,controllers.csv,Derived from active run evidence,Derived from CSV; not an independent replication
+RUN-04,"CPU latency, batch 1",AC NR=73.278943 ms; Ridge=0.066537 ms; GATv2=2.187834 ms,AC NR=73.278943 ms; Ridge=0.066537 ms; GATv2=2.187834 ms,latency.csv,Derived from active run evidence,Derived from CSV; not an independent replication
+RUN-05,Intact hosting capacity,No control=36%; rule=50%; PPO=43%,No control=36%; rule=50%; PPO=43%,hosting_capacity.csv,Derived from active run evidence,Derived from CSV; not an independent replication
+RUN-06,IEEE 33-bus transfer,Intact Ridge R2=0.999997; reconfigured Ridge R2=0.611561,Intact Ridge R2=0.999997; reconfigured Ridge R2=0.611561,case33_models.csv,Derived from active run evidence,Derived from CSV; not an independent replication

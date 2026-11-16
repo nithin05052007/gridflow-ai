@@ -1,0 +1,19 @@
+{
+  "weights_identical": false,
+  "action_lower_bounds": {
+    "API default PPO": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "Audited PPO": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      0.0
+    ]
+  }
+}

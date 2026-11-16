@@ -1,0 +1,13 @@
+Category,Configuration,Penetration,Violation_Pct,Min_Voltage_pu,Ridge_RMSE,Ridge_R2,Top_Model_Rank
+Sampling,"Default (1-in-20, offset 0)",30% EV,0.0,0.9615497133234467,1.0184510439061572e-06,0.7142802851463746,Ridge R2 > 0.99
+Sampling,"Alternative (1-in-20, offset 10)",30% EV,0.0,0.9615024631759186,1.1795817148870773e-06,0.710640579604503,Ridge R2 > 0.99 (Invariance Confirmed)
+Winsorization,No Cap (Raw 857.7 kW spike),30% EV,0.0,0.96238607758272,6.829062193103176e-07,0.7139889485177146,High Variance Spikes
+Winsorization,"Chosen Cap (59.6 kW, 99.9th pct)",30% EV,0.0,0.9615497133234467,1.0184510439061572e-06,0.7142802851463746,Stable Regularization
+Winsorization,99.5th Percentile (43.5 kW),30% EV,0.0,0.9615497133234467,1.0184510439061572e-06,0.7142802851463746,Over-conservative Clipping
+EV Scale,0.5x Load Scale,30% EV,0.0,0.9622376559695366,5.826486847381333e-07,0.7142783483389215,Ridge R2 > 0.99 across all scales
+EV Scale,1.0x Load Scale,30% EV,0.0,0.9615497133234467,1.0184510439061572e-06,0.7142802851463746,Ridge R2 > 0.99 across all scales
+EV Scale,1.5x Load Scale,30% EV,0.0,0.9608544504086253,2.219155589128993e-06,0.7142743844847649,Ridge R2 > 0.99 across all scales
+Placement,Distant Feeder Clustered (Buses 9-14),30% EV,0.0,0.956648837161711,6.8072672924173776e-06,0.7298988066937226,Severe Voltage Sag (Radial)
+Placement,Random Mapping 1 (Seed 42),30% EV,0.0,0.9609967649730939,8.872431720300985e-06,0.7073901998996898,Ridge R2 > 0.99 (Placement Invariant)
+Placement,Random Mapping 2 (Seed 123),30% EV,0.0,0.9592156591247418,5.11281049365032e-06,0.7142425562063659,Ridge R2 > 0.99 (Placement Invariant)
+Placement,Random Mapping 3 (Seed 456),30% EV,0.0,0.9603870168899736,8.433817792188301e-06,0.7141720474818164,Ridge R2 > 0.99 (Placement Invariant)
