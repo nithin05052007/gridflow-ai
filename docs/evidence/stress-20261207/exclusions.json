@@ -1,0 +1,219 @@
+[
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 1,
+    "source_row": 2552,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 4,
+    "source_row": 1676,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 7,
+    "source_row": 776,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 13,
+    "source_row": 1221,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 16,
+    "source_row": 2845,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "mild",
+    "outage_code": 0,
+    "sample_id": 28,
+    "source_row": 1814,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "moderate",
+    "outage_code": 0,
+    "sample_id": 6,
+    "source_row": 1795,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "moderate",
+    "outage_code": 0,
+    "sample_id": 16,
+    "source_row": 1695,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 0,
+    "source_row": 1752,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 1,
+    "source_row": 1255,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 4,
+    "source_row": 314,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 5,
+    "source_row": 1366,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 8,
+    "source_row": 2325,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 12,
+    "source_row": 1034,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 13,
+    "source_row": 1064,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 15,
+    "source_row": 575,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 16,
+    "source_row": 2120,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 17,
+    "source_row": 963,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 18,
+    "source_row": 820,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 19,
+    "source_row": 1710,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 20,
+    "source_row": 1456,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 21,
+    "source_row": 1058,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 22,
+    "source_row": 357,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 23,
+    "source_row": 631,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 24,
+    "source_row": 1727,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 25,
+    "source_row": 801,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 26,
+    "source_row": 1588,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 28,
+    "source_row": 2096,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 29,
+    "source_row": 528,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 30,
+    "source_row": 2642,
+    "reason": "LoadflowNotConverged"
+  },
+  {
+    "regime": "high_load",
+    "outage_code": 0,
+    "sample_id": 31,
+    "source_row": 2801,
+    "reason": "LoadflowNotConverged"
+  }
+]

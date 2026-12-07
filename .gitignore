@@ -23,3 +23,6 @@ Thumbs.db
 
 # Original raw dataset (58.7 GB; exceeds GitHub's file limit)
 /raw_dataset_csv/ACN_original_all_readings.csv
+
+# Local verification output
+verification-*.txt

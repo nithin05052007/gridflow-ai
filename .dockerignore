@@ -1,0 +1,7 @@
+.git
+.venv
+venv
+__pycache__
+raw_dataset_csv
+.gitignore
+verification-*.txt

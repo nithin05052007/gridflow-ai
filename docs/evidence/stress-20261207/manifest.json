@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "git_sha": "d57dfbd8185e043b57637c1c4229fe620b18a4c6",
+  "dirty_worktree": true,
+  "sha256": {
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\outage-physics-20261028\\models\\gnn_seed_123.pt": "04deb1b971ed90ff4634b12776a28aa3a3a1ab1e0fb667ac7e9c10cae9e525c3",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\outage-physics-20261028\\models\\gnn_seed_42.pt": "48269f560a36e3491359b211a5d41b4d4ea7579b0f739c554017bb2665111f5c",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\outage-physics-20261028\\models\\gnn_seed_456.pt": "d9c9c58078248ce1ca63481a154a98cb795885581a3de601271be72c55b05d36",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\outage-physics-20261028\\models\\physics_preprocessing.joblib": "52914ab8a1f113bbb0ea2c3d498db2474814eed59579f6d0751237f8b0e4ddb1",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\state-estimation-optimization-20261028\\scenario_cache.joblib": "2887e7f673b0b4df0ee90b5513dec5c225d842d21c24d5f149ee7808fda93bd3",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\gridflow_evaluation\\stress.py": "605babb43f1e052c88fb8b73f736f7874484ab0cbe011f3adf2b67c46d08cf6c",
+    "docs\\stress_protocol.json": "a29622665f6ed296fb70ad24862fbf0a0ca671b54758edb97404235fe3a633e7"
+  },
+  "protocol": {
+    "seed": 20261207,
+    "samples_per_topology_per_regime": 32,
+    "codes": [
+      null,
+      0,
+      4,
+      8,
+      12,
+      15,
+      19
+    ],
+    "regimes": {
+      "mild": [
+        0.9,
+        1.1
+      ],
+      "moderate": [
+        0.75,
+        1.25
+      ],
+      "high_load": [
+        1.2,
+        1.5
+      ]
+    },
+    "lower_pu": 0.95,
+    "upper_pu": 1.05,
+    "scope": "New synthetic loads on the same IEEE 14-bus grid. No external or cross-grid validation. Frozen existing GNN; no tuning from stress results."
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.14.1+cpu",
+    "torch-geometric": "2.8.1",
+    "pandapower": "3.5.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3"
+  },
+  "attempted": 672,
+  "excluded": 31
+}

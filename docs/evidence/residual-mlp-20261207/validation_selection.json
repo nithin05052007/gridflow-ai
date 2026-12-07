@@ -1,0 +1,22 @@
+[
+  {
+    "shrink": 0.0,
+    "validation_rmse": 0.0030811923764957733
+  },
+  {
+    "shrink": 0.25,
+    "validation_rmse": 0.0024418934868138758
+  },
+  {
+    "shrink": 0.5,
+    "validation_rmse": 0.0018781280335437352
+  },
+  {
+    "shrink": 0.75,
+    "validation_rmse": 0.001478954998838822
+  },
+  {
+    "shrink": 1.0,
+    "validation_rmse": 0.0013937980906441204
+  }
+]

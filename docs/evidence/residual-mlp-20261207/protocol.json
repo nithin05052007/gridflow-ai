@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "hidden": 96,
+  "max_epochs": 120,
+  "patience": 22,
+  "batch_size": 128,
+  "lr": 0.0005,
+  "weight_decay": 1e-05,
+  "gradient_clip": 2.0,
+  "selection": "Equal-weight validation-topology RMSE; shrink multiplier selected only on validation.",
+  "scope": "Shared per-node residual MLP with identical normalized physics/node-identity features. No message passing or edge attributes. Same training rows, loss, optimizer schedule, max epochs, seeds and early stopping rule as original GNN. Width differs; counts reported. Reused internal test benchmark, not independent validation."
+}

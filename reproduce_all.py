@@ -19,7 +19,7 @@ RUN_ID = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 RUN_DIR = BASE_DIR / "results" / "runs" / RUN_ID
 MODEL_DIR = RUN_DIR / "models"
 LOG_DIR = RUN_DIR / "logs"
-PYTHON = BASE_DIR / "venv" / "Scripts" / "python.exe"
+PYTHON = Path(sys.executable)
 
 PIPELINE = [
     ("A: branch audit", "step_final_part_a.py"),

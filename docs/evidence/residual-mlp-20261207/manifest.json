@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "protocol": {
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "hidden": 96,
+    "max_epochs": 120,
+    "patience": 22,
+    "batch_size": 128,
+    "lr": 0.0005,
+    "weight_decay": 1e-05,
+    "gradient_clip": 2.0,
+    "selection": "Equal-weight validation-topology RMSE; shrink multiplier selected only on validation.",
+    "scope": "Shared per-node residual MLP with identical normalized physics/node-identity features. No message passing or edge attributes. Same training rows, loss, optimizer schedule, max epochs, seeds and early stopping rule as original GNN. Width differs; counts reported. Reused internal test benchmark, not independent validation."
+  },
+  "git_sha": "d57dfbd8185e043b57637c1c4229fe620b18a4c6",
+  "dirty_worktree": true,
+  "sha256": {
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\gridflow_evaluation\\residual_mlp.py": "cab069914531f6fb54aa1a7c4ca537f7d584514d9e252415276317d675a26ee1",
+    "physics_voltage_estimator.py": "d0ae787f4596b75b7cc16ef54d159d70b36c32c82680476a108f36b82b79a65c",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\state-estimation-optimization-20261028\\scenario_cache.joblib": "2887e7f673b0b4df0ee90b5513dec5c225d842d21c24d5f149ee7808fda93bd3",
+    "C:\\Users\\nithin\\source\\repos\\gridflow-ai\\results\\runs\\outage-physics-20261028\\models\\physics_preprocessing.joblib": "52914ab8a1f113bbb0ea2c3d498db2474814eed59579f6d0751237f8b0e4ddb1"
+  },
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "numpy": "2.2.6",
+    "pandapower": "3.5.6",
+    "torch-geometric": "2.8.1"
+  },
+  "selected": {
+    "shrink": 1.0,
+    "validation_rmse": 0.0013937980906441204
+  },
+  "training_seconds": 26.485352799999873,
+  "mlp_parameters": 21313,
+  "gnn_parameters": 20545
+}
